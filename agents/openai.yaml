@@ -1,0 +1,4 @@
+interface:
+  display_name: "skill search"
+  short_description: "从本机和公开社区发现、审查、实测并比较适合任务的智能体技能"
+  default_prompt: "请用 $skill-search 根据我的任务搜索并实测候选技能，给出推荐及证据。"
